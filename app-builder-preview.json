@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "КИНЬ",
+      "hasCanvas": false,
+      "bodyTextLen": 479,
+      "bodyTextHash": "ccd6e8107aca6b7d5b78f2595aa7962d978e71d5199d6f03326286396fc6e0de",
+      "bodyTextPrefix": "КИНЬ телефон → телефон Кинь файл на другой телефон Фото, видео, ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "КИНЬ",
+      "hasCanvas": false,
+      "bodyTextLen": 479,
+      "bodyTextHash": "ccd6e8107aca6b7d5b78f2595aa7962d978e71d5199d6f03326286396fc6e0de",
+      "bodyTextPrefix": "КИНЬ телефон → телефон Кинь файл на другой телефон Фото, видео, ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
